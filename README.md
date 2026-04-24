@@ -81,6 +81,13 @@ It may still be vulnerable to advanced statistical or machine learning-based ste
 | Image Quality         | Moderate        | High                   |
 
 ---
+## Steganalysis Result (zsteg)
+
+### Traditional LSB
+![zsteg-traditional](screenshots/zsteg-traditional.png)
+
+### StegoAgApp (Randomized LSB)
+![zsteg-randomized](screenshots/zsteg-randomized.png)
 
 ## Technologies Used
 
