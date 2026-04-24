@@ -91,14 +91,25 @@ It may still be vulnerable to advanced statistical or machine learning-based ste
 * PHPMailer (optional email feature)
 
 ---
+## Repository Scope
+
+This repository focuses on the **core steganography logic** of the system.
+
+For simplicity and clarity, only the backend implementation of the randomized LSB algorithm is included, covering:
+
+* Message embedding process
+* Message extraction process
+* Key-based randomization mechanism
+
+The full web application (UI, authentication, and additional features) is not included in this repository.
+
 
 ## How to Run
 
 1. Clone this repository
 2. Place it in your web server directory (e.g., `htdocs`)
 3. Start Apache & MySQL (XAMPP recommended)
-4. Import the database (if provided)
-5. Open in browser:
+4. Open in browser:
 
    ```
    http://localhost/StegoAgApp
