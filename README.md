@@ -168,11 +168,11 @@ Users upload the stego image and input the correct key to retrieve the hidden me
 ## 👤 Author
 
 **Aghna Ilma Warahima**
-Final Year Student – Information Technology
+Bachelor of Information Security  
 Universiti Tun Hussein Onn Malaysia
 
 ---
 
 ## License
 
-This project is developed for educational purposes only.
+This project is licensed under the MIT License.
