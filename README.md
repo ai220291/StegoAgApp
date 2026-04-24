@@ -104,7 +104,7 @@ For simplicity and clarity, only the backend implementation of the randomized LS
 The full web application (UI, authentication, and additional features) is not included in this repository.
 
 
-## ▶️ How to Run
+## How to Run
 
 This repository contains the **core backend logic** of the steganography system.
 
@@ -123,11 +123,22 @@ To test the implementation:
 > This is not the full web application. UI, authentication, and additional features are not included in this repository.
 
 
-## Screenshots
+## 📷 Screenshots
 
-*(Add screenshots here: login page, hide message, extract message)*
+### 🔐 Login Page
 
----
+![Login Page](screenshots/login-page.png)
+
+### 📝 Hide Message Interface
+
+Users can upload an image, enter a secret message, and provide a key for randomized embedding.
+![Hide Message](screenshots/hide-message.png)
+
+### 📤 Extract Message Interface
+
+Users upload the stego image and input the correct key to retrieve the hidden message.
+![Extract Message](screenshots/extract-message.png)
+
 
 ## ⚠️ Limitations
 
@@ -155,6 +166,6 @@ Universiti Tun Hussein Onn Malaysia
 
 ---
 
-## 📄 License
+## License
 
 This project is developed for educational purposes only.
