@@ -104,25 +104,24 @@ For simplicity and clarity, only the backend implementation of the randomized LS
 The full web application (UI, authentication, and additional features) is not included in this repository.
 
 
-▶️ How to Run
+## ▶️ How to Run
 
-This repository contains the core backend logic of the steganography system.
+This repository contains the **core backend logic** of the steganography system.
 
 To test the implementation:
 
-Clone this repository
-Place it inside your web server directory (e.g., htdocs)
-Start Apache using XAMPP or any local server
-Use the provided sample images in the sample-image-for-testing/ folder
-Run the embedding or extraction scripts via browser or local server
+1. Clone this repository
+2. Place it inside your web server directory (e.g., `htdocs`)
+3. Start Apache using XAMPP or any local server
+4. Use the provided sample images in the `sample-image-for-testing/` folder
+5. Run the embedding or extraction scripts via browser or local server
 
-💡 Tip:
-The sample images are recommended for initial testing to ensure compatibility and sufficient capacity.
+> 💡 Tip:
+> The sample images are recommended for initial testing to ensure compatibility and sufficient capacity.
 
-⚠️ Note:
-This is not the full web application. UI, authentication, and additional features are not included in this repository.
+> ⚠️ Note:
+> This is not the full web application. UI, authentication, and additional features are not included in this repository.
 
----
 
 ## Screenshots
 
