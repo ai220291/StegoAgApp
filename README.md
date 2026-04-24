@@ -166,11 +166,11 @@ Users upload the stego image and input the correct key to retrieve the hidden me
 ---
 
 ## 👤 Author
-
-**Aghna Ilma Warahima**
+Aghna Ilma Warahima  
 Bachelor of Information Security  
-Universiti Tun Hussein Onn Malaysia
+Universiti Tun Hussein Onn Malaysia  
 
+Developed as part of a Final Year Project (FYP)
 ---
 
 ## License
